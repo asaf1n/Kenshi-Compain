@@ -91,7 +91,7 @@ sid,name_en,name_ru,building_category,is_interior,is_node,unlock_status,unlocked
 5368-furniture_otto.mod,Bread Oven,Хлебная печь,FOOD,true,,locked,Хлебопечение (1962-gamedata.base),0,0,Стройматериалы: 4,4,1,4,0,0,0,1,24,4,13,0,Вода (rate=100%); Мука (rate=100%),Хлеб,,,
 16858-nodes_otto1.mod,Sitting Box,Ящик-стул,INTERIOR,true,,unlocked,Простая мебель (62165-rebirth.mod),0,0,Стройматериалы: 1,1,0.2,0.2,0,0,1,1,1,17,0,0,,,,,
 1783-gamedata.base,Prisoner Cage,Тюремная клетка,INTERIOR,true,,unlocked,Лишение свободы (2793-gamedata.base),0,0,Железные листы: 5,4,1,4,0,0,1,1,1,8,0,0,,,,,
-3460-otto.mod,Bed,Кровать,INTERIOR,true,,unlocked,Кровати (42179-rebirth.mod),19,9,Стройматериалы: 1; Ткани: 4,4,1,4,0,0,1,8,1,6,0,0,,,,,
+3460-otto.mod,Bed,Кровать,INTERIOR,true,,unlocked,Кровати (42179-rebirth.mod),19,8,Стройматериалы: 1; Ткани: 4,4,1,4,0,0,1,8,1,6,0,0,,,,,
 3461-otto.mod,Bench,Скамья,INTERIOR,true,,unlocked,Простая мебель (62165-rebirth.mod),0,0,Стройматериалы: 1,1,0.5,0.5,0,0,1,1,1,17,0,0,,,,,
 3465-otto.mod,Display Stand,Стенд для трофеев,INTERIOR,true,,locked,Разная мебель (62167-rebirth.mod),0,0,Стройматериалы: 1,1,1,1,0,0,5,1,1,13,0,0,,,,,
 3468-otto.mod,Stool,Табурет,INTERIOR,true,,unlocked,Простая мебель (62165-rebirth.mod),0,0,Стройматериалы: 1,1,0.5,0.5,0,0,1,1,1,17,0,0,,,,,

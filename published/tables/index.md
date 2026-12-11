@@ -1,7 +1,7 @@
 # Табличные выгрузки
 
-- snapshot_id: `sha256-07f0eb0567f4af38cdfac8e4e45d8f51c18fc0df5f8c881b4cf2f5a8eccb4b5c`
-- Игровое время: День 136, 20:21
+- snapshot_id: `sha256-b97ed96dfd69420674fe50d5fe2c5d9a0f22cf30bfa4d83b0d7dd791734165ea`
+- Игровое время: День 137, 09:36
 - Формат: CSV, UTF-8, RFC 4180.
 - Справочник игры: base, Newwworld, Dialogue, rebirth, Russian Dark UI simplistic, Martial Arts Fast Dodger, Better Map RUS and Zones
 
@@ -11,9 +11,9 @@
 |---|---|---|---|---|---|
 | `squad.csv` | 30 | character_id | character_id, squad_id | [словарь](dict/squad.md) | Отряд, статы |
 | `equipment.csv` | 252 | location_kind, character_id, kind, slot, sid, level, quality | character_id, sid, building_id | [словарь](dict/equipment.md) | Снаряжение |
-| `inventory.csv` | 456 | character_id, container, slot, base_sid, level, dup_no | character_id, base_sid, item_sid | [словарь](dict/inventory.md) | Инвентарь |
-| `storage.csv` | 224 | location_key, zone, building_id, container, item, item_sid | building_id, item_sid | [словарь](dict/storage.md) | Склады |
-| `buildings.csv` | 176 | location_key, zone, parent_instance_id, instance_id | instance_id, parent_instance_id, template_sid | [словарь](dict/buildings.md) | Постройки |
+| `inventory.csv` | 444 | character_id, container, slot, base_sid, level, dup_no | character_id, base_sid, item_sid | [словарь](dict/inventory.md) | Инвентарь |
+| `storage.csv` | 231 | location_key, zone, building_id, container, item, item_sid | building_id, item_sid | [словарь](dict/storage.md) | Склады |
+| `buildings.csv` | 175 | location_key, zone, parent_instance_id, instance_id | instance_id, parent_instance_id, template_sid | [словарь](dict/buildings.md) | Постройки |
 | `research.csv` | 181 | category, level, sid | sid | [словарь](dict/research.md) | Технологии |
 | `build_catalog.csv` | 229 | building_category, sid | sid, upgrades_to | [словарь](dict/build_catalog.md) | Каталог построек |
 | `biome_resources.csv` | 74 | biome_sid | biome_sid | [словарь](dict/biome_resources.md) | Ресурсы регионов |
@@ -35,9 +35,9 @@
 | `races.csv` | 53 | sid | sid | [словарь](dict/races.md) | Расы, климат |
 | `region_encounters.csv` | 712 | region_name_en, source, squad_name, squad_sid | region_name_en, squad_sid, faction_sid | [словарь](dict/region_encounters.md) | Встречи по регионам |
 | `location_garrisons.csv` | 677 | instance_id, squad_name, squad_sid | instance_id, template_sid, squad_sid, faction_sid | [словарь](dict/location_garrisons.md) | Гарнизоны объектов |
-| `skills_history.csv` | 1302 | day, character_id, skill | character_id | [словарь](dict/skills_history.md) | Динамика навыков |
-| `campaign_history.csv` | 6 | day | day | [словарь](dict/campaign_history.md) | Казна и отряд |
-| `relations_history.csv` | 107 | day, faction_sid | faction_sid | [словарь](dict/relations_history.md) | Дипломатия по дням |
+| `skills_history.csv` | 1344 | day, character_id, skill | character_id | [словарь](dict/skills_history.md) | Динамика навыков |
+| `campaign_history.csv` | 7 | day | day | [словарь](dict/campaign_history.md) | Казна и отряд |
+| `relations_history.csv` | 108 | day, faction_sid | faction_sid | [словарь](dict/relations_history.md) | Дипломатия по дням |
 
 ## Примечания
 

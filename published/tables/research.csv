@@ -47,7 +47,7 @@ sid,name_en,name_ru,category,status,level,tech_level_upgrade,blueprint_only,paid
 2915-gamedata.base,Defensive Walls,Защитные стены,Defence,queued,2,,,true,0,0,1,6,,Книга: 6,Кустарные стены,Кустарные стены,Пандус защитной стены II; Защитная стена II; Защитные ворота II,,,
 3965-gamedata.base,Corpse Disposal,Уборка трупов,Defence,available,2,,,,,0,1,8,,,,,Крематорий,,,
 2793-gamedata.base,Imprisonment,Лишение свободы,Defence,completed,3,,,true,,1,1,6,,Книга: 1,,,Тюремная клетка,,,
-2888-gamedata.base,Mounted Crossbows II,Арбалетные турели II,Defence,in_progress,3,,,true,98.91,0,1,6,,Древняя научная книга: 1,Арбалетные турели,,Арбалет-турель МкII,,,
+2888-gamedata.base,Mounted Crossbows II,Арбалетные турели II,Defence,in_progress,3,,,true,100.64,0,1,6,,Древняя научная книга: 1,Арбалетные турели,,Арбалет-турель МкII,,,
 2890-gamedata.base,Composite Runners,Композитные салазки,Defence,completed,3,,,true,,1,1,8,,Книга: 1,,,,Арбалет-турель; Арбалет-турель МкII,prod_mult=1.05,
 3002-gamedata.base,Prototype Harpoon Turrets,Прототип гарпунных турелей,Defence,completed,3,,,true,,1,1,4,,Древняя научная книга: 1,Арбалетные турели,,Гарпун-турель,,,
 47762-rebirth.mod,Crossbow Turret Spotlight Fitting,Фара на арбалет-турель,Defence,queued,3,,,true,0,0,1,2,,Книга: 1,Арбалетные турели II,Арбалетные турели II,Арбалет-турель MкII [свет],,,
